@@ -5,7 +5,7 @@
 ## Download
 
 - **Latest release:** https://github.com/jsocarras975-hub/N3xUx-Releases/releases/latest
-- **Current version (1.22), direct APK:** https://raw.githubusercontent.com/jsocarras975-hub/N3xUx-Releases/main/N3xUx-1.22.apk
+- **Current version (1.23), direct APK:** https://raw.githubusercontent.com/jsocarras975-hub/N3xUx-Releases/main/N3xUx-1.23.apk
 - **Project page:** https://jsocarras975-hub.github.io/N3xUx-Releases/
 
 Free. No ads, no tracking, no account. Android 8.0+.
